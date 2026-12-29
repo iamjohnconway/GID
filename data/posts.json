@@ -1,0 +1,86 @@
+[
+  {
+    "id": "emerald-garden",
+    "gem": "emerald",
+    "cat": "know",
+    "tFa": "باغ پنهان درون زمرد",
+    "tEn": "The hidden garden inside an emerald",
+    "sFa": "چرا زمرد تقریباً هیچ‌وقت کاملاً پاک نیست و چرا این چیز بدی نیست.",
+    "sEn": "Why an emerald is almost never flawless, and why that is fine.",
+    "bFa": "بیشتر زمردهای طبیعی میان‌بار دارند: رگه‌ها، بلورهای ریز و شکاف‌های مویی که هنگام رشد سنگ در آن مانده‌اند. گوهرشناسان به این منظره «باغ» می‌گویند، چون زیر ذره‌بین به شاخ و برگ می‌ماند.\n\n## میان‌بار، نشانهٔ طبیعی بودن\nاین رگه‌ها به شناخت سنگ کمک می‌کنند. زمردی که زیر ذره‌بین کاملاً پاک است، ارزش بررسی بیشتر دارد؛ ممکن است ساختهٔ آزمایشگاه باشد.\n\n## روغن‌زنی\nپر کردن شکاف‌های مویی با روغن بی‌رنگ یا رزین، بهسازی رایجی در زمرد است. خود این کار ایراد نیست؛ نگفتنش ایراد است. نوع و میزان بهسازی باید در گزارش سنگ ثبت شود.\n\n## نگهداری\nزمرد را با آب ولرم، صابون ملایم و پارچهٔ نرم تمیز کنید. دستگاه فراصوت، بخار و حلال‌ها می‌توانند روغن را بیرون بکشند یا شکاف را بزرگ‌تر کنند.",
+    "bEn": "Most natural emeralds carry inclusions: veils, tiny crystals and hairline fissures caught while the stone grew. Gemmologists call the view a “jardin”, French for garden, because under a loupe it looks like foliage.\n\n## Inclusions as evidence\nThey help identify the stone. An emerald that looks perfectly clean under magnification deserves a closer check, because it may have been grown in a laboratory.\n\n## Oiling\nFilling fissures with colourless oil or resin is a common emerald treatment. The treatment is not the problem; leaving it out of the paperwork is. Its type and degree belong in the report.\n\n## Care\nClean an emerald with lukewarm water, mild soap and a soft cloth. Ultrasonic cleaners, steam and solvents can draw out the oil or widen a fissure.",
+    "on": true
+  },
+  {
+    "id": "mohs",
+    "gem": "diamond",
+    "cat": "know",
+    "tFa": "سختی موس چه می‌گوید و چه نمی‌گوید",
+    "tEn": "What the Mohs scale tells you, and what it doesn’t",
+    "sFa": "الماس سخت‌ترین است، اما با یک ضربهٔ بد می‌شکند. سختی و چقرمگی دو چیزند.",
+    "sEn": "Diamond is the hardest, yet one bad knock can split it. Hardness and toughness differ.",
+    "bFa": "مقیاس موس نشان می‌دهد کدام کانی روی دیگری خط می‌اندازد. تالک عدد ۱ دارد و الماس عدد ۱۰.\n\n## فاصلهٔ عددها برابر نیست\nاین مقیاس فقط ترتیب را نشان می‌دهد. فاصلهٔ واقعی سختی بین یاقوت با عدد ۹ و الماس با عدد ۱۰ بسیار بیشتر از فاصلهٔ عددهای پایین‌تر است.\n\n## سختی یعنی مقاومت در برابر خراش\nمقاومت در برابر شکستن، چقرمگی نام دارد. الماس در راستای رخ‌های بلورش می‌تواند دو نیم شود، در حالی که یشم نفریت با سختی حدود ۶ تا ۶٫۵ یکی از چقرمه‌ترین سنگ‌هاست.\n\n## در عمل\nسنگ‌های نرم‌تر از ۷ برای گوشواره و آویز مناسب‌ترند تا انگشتر روزمره. هر سنگ را جدا نگه دارید تا سنگ سخت‌تر روی آن خط نیندازد.",
+    "bEn": "The Mohs scale shows which mineral scratches which. Talc sits at 1 and diamond at 10.\n\n## The steps are not equal\nThe scale gives an order only. The real gap in hardness between corundum at 9 and diamond at 10 is far larger than the gaps lower down.\n\n## Hardness means resistance to scratching\nResistance to breaking is called toughness. A diamond can split along its cleavage planes, while nephrite jade, at about 6 to 6.5, is one of the toughest stones there is.\n\n## In practice\nStones softer than 7 suit earrings and pendants better than an everyday ring. Store each stone separately so a harder one cannot scratch it.",
+    "on": true
+  },
+  {
+    "id": "ruby-spinel",
+    "gem": "spinel",
+    "cat": "story",
+    "tFa": "لعلی که قرن‌ها یاقوت خوانده شد",
+    "tEn": "The spinel that passed for a ruby",
+    "sFa": "یکی از نام‌دارترین «یاقوت»های جهان، در تاج سلطنتی بریتانیا، در واقع لعل است.",
+    "sEn": "One of the world’s best-known “rubies”, set in a British crown, is really a spinel.",
+    "bFa": "لعل و یاقوت سرخ گاهی در یک معدن پیدا می‌شوند و رنگشان به هم نزدیک است. پیش از گوهرشناسی نوین، جدا کردنشان با چشم تقریباً ممکن نبود.\n\n## یاقوت شاهزادهٔ سیاه\nسنگ سرخ بزرگ روی تاج شاهی بریتانیا به «یاقوت شاهزادهٔ سیاه» معروف است، اما گونهٔ آن اسپینل است؛ همان که در فارسی لعل می‌گوییم.\n\n## امروز چطور تشخیص می‌دهیم\nیاقوت نور را دو پرتو می‌کند و اسپینل نمی‌کند. ضریب شکست و وزن مخصوص هم متفاوت است: یاقوت حدود ۴ و اسپینل حدود ۳٫۶.\n\n## لعل، سنگی با ارزش خودش\nلعل دیگر جانشین یاقوت نیست. رنگ زنده و درخشش آن خواهان خودش را دارد و بسیاری از لعل‌ها بدون بهسازی به بازار می‌آیند.",
+    "bEn": "Spinel and ruby can come from the same deposits, and their reds sit close together. Before modern gemmology, telling them apart by eye was nearly impossible.\n\n## The Black Prince’s Ruby\nThe large red stone on the front of the British Imperial State Crown is known as the Black Prince’s Ruby, but its species is spinel.\n\n## How we tell today\nRuby splits light into two rays and spinel does not. Refractive index and specific gravity differ too: about 4 for ruby, about 3.6 for spinel.\n\n## A stone in its own right\nSpinel is no longer a stand-in for ruby. Its lively colour has its own following, and many spinels reach the market untreated.",
+    "on": true
+  },
+  {
+    "id": "turquoise-care",
+    "gem": "turquoise",
+    "cat": "care",
+    "tFa": "فیروزه را چطور سال‌ها آبی نگه داریم",
+    "tEn": "Keeping turquoise blue for years",
+    "sFa": "فیروزه متخلخل است؛ عطر، عرق و چربی رنگش را عوض می‌کند.",
+    "sEn": "Turquoise is porous, so perfume, sweat and oils change its colour.",
+    "bFa": "فیروزه سنگی متخلخل با سختی ۵ تا ۶ است. یعنی هم زودتر از سنگ‌های سخت خراش برمی‌دارد و هم مایعات را به خود می‌کشد.\n\n## آخرین چیزی که می‌پوشید\nاول عطر و کرم بزنید، بعد از چند دقیقه فیروزه را به دست یا گردن کنید. شب هم اول آن را دربیاورید.\n\n## تمیز کردن\nیک پارچهٔ نرم و کمی نم‌دار کافی است. مواد شوینده، دستگاه فراصوت و بخار برای فیروزه مناسب نیستند.\n\n## هنگام خرید\nبپرسید سنگ طبیعی است، تثبیت شده یا رنگ شده. تثبیت با رزین رایج است و باید به خریدار گفته شود.",
+    "bEn": "Turquoise is a porous stone with a hardness of 5 to 6. It scratches sooner than harder gems, and it also absorbs liquids.\n\n## Last on, first off\nPut on perfume and cream first, wait a few minutes, then the turquoise. At night, take it off first.\n\n## Cleaning\nA soft, slightly damp cloth is enough. Detergents, ultrasonic cleaners and steam do not suit turquoise.\n\n## When buying\nAsk whether the stone is natural, stabilised or dyed. Stabilising with resin is common and should be disclosed.",
+    "on": true
+  },
+  {
+    "id": "four-cs",
+    "gem": "diamond",
+    "cat": "buy",
+    "tFa": "چهار معیار الماس، به زبان ساده",
+    "tEn": "The four Cs of diamond, in plain words",
+    "sFa": "تراش، رنگ، پاکی و قیراط؛ و این‌که کدام بیشتر به چشم می‌آید.",
+    "sEn": "Cut, colour, clarity and carat, and which one the eye notices most.",
+    "bFa": "قیمت الماس با چهار معیار سنجیده می‌شود. جدول راپاپورت هم بر پایهٔ رنگ، پاکی و وزن مرتب شده است.\n\n## تراش\nتراش خوب نور را به چشم برمی‌گرداند. بیشتر درخششی که می‌بینید از تراش می‌آید، نه از درجهٔ پاکی.\n\n## رنگ\nدرجه‌ها از D، یعنی بی‌رنگ، شروع می‌شوند و تا Z ادامه دارند. تفاوت دو درجهٔ کنار هم را بیشتر مردم بدون مقایسه نمی‌بینند.\n\n## پاکی\nاز IF، یعنی بدون میان‌بار درونی زیر ذره‌بین ده‌برابر، تا I که میان‌بارش با چشم دیده می‌شود.\n\n## قیراط\nقیراط واحد وزن است: هر قیراط ۰٫۲ گرم. دو الماس هم‌وزن با تراش‌های متفاوت می‌توانند از روبه‌رو یک اندازه به نظر نرسند.",
+    "bEn": "A diamond’s price rests on four criteria. The Rapaport list is itself arranged by colour, clarity and weight.\n\n## Cut\nA good cut returns light to the eye. Most of the sparkle you see comes from the cut, not the clarity grade.\n\n## Colour\nGrades start at D, colourless, and run to Z. Most people cannot see the difference between neighbouring grades without a side-by-side comparison.\n\n## Clarity\nFrom IF, with no internal inclusions under ten-times magnification, to I, where inclusions are visible to the eye.\n\n## Carat\nCarat is a unit of weight: one carat is 0.2 grams. Two diamonds of equal weight but different cuts can look different in size from above.",
+    "on": true
+  },
+  {
+    "id": "agate-ring",
+    "gem": "agate",
+    "cat": "buy",
+    "on": true,
+    "tFa": "عقیق انگشتر را چطور انتخاب کنیم",
+    "tEn": "Choosing an agate for a ring",
+    "sFa": "نقش، یکنواختی رنگ و پرداخت؛ سه چیزی که پیش از خرید نگاه می‌کنیم.",
+    "sEn": "Pattern, evenness of colour and polish: three things to look at before buying.",
+    "bFa": "عقیق از خانوادهٔ کلسدونی و نوعی کوارتز ریزبلور است. با سختی ۶٫۵ تا ۷ برای انگشتر انتخاب مناسبی است و قرن‌هاست روی نگین‌های ایرانی دیده می‌شود.\n\n## نقش و لایه‌ها\nلایه‌های عقیق هنگام رشد آن در حفره‌های سنگ شکل گرفته‌اند. هیچ دو نگینی نقش یکسان ندارند؛ نقشی را انتخاب کنید که وسط نگین جا افتاده باشد.\n\n## رنگ‌آمیزی\nعقیق متخلخل است و رنگ کردن آن رایج. رنگ خیلی تند و کاملاً یکنواخت جای پرسیدن دارد. از فروشنده بخواهید بهسازی را روی فاکتور یا شناسنامه بنویسد.\n\n## پرداخت\nنگین را زیر نور کج کنید. سطح خوب، نور را یک‌دست و بدون موج یا خط برمی‌گرداند.",
+    "bEn": "Agate belongs to the chalcedony family, a fine-grained quartz. At 6.5 to 7 in hardness it suits rings well, and it has been worn in Iranian signets for centuries.\n\n## Pattern and bands\nThe bands formed as the agate grew inside cavities in rock. No two stones match; pick a pattern that sits well in the centre of the cabochon.\n\n## Dyeing\nAgate is porous, and dyeing it is common. A very strong, perfectly even colour is worth a question. Ask the seller to write any treatment on the invoice or passport.\n\n## Polish\nTilt the stone under a light. A good surface returns the light evenly, with no ripples or scratches."
+  },
+  {
+    "id": "tanzanite",
+    "gem": "tanzanite",
+    "cat": "story",
+    "tFa": "تانزانیت؛ سنگی از یک گوشهٔ زمین",
+    "tEn": "Tanzanite, a gem from one corner of the earth",
+    "sFa": "تنها معدن تجاری آن در تپه‌های مرلانی تانزانیاست.",
+    "sEn": "Its only commercial source lies in the Merelani hills of Tanzania.",
+    "bFa": "تانزانیت گونهٔ آبی تا بنفش کانی زوئیزیت است. در دههٔ ۱۹۶۰ در نزدیکی کوه کلیمانجارو شناخته شد و نامش را از کشور تانزانیا گرفت.\n\n## سه رنگ در یک سنگ\nبلور تانزانیت از سه جهت سه رنگ متفاوت نشان می‌دهد. تراشکار با انتخاب جهت، تعیین می‌کند سنگ آبی‌تر دیده شود یا بنفش‌تر.\n\n## گرمادهی\nبیشتر تانزانیت‌ها هنگام پیدا شدن قهوه‌ای‌اند و با گرما آبی می‌شوند. این بهسازی پایدار و رایج است و باید ثبت شود.\n\n## مراقبت\nسختی آن ۶ تا ۷ است و از ضربه و تغییر ناگهانی دما آسیب می‌بیند. برای آویز و گوشواره انتخاب امن‌تری است تا انگشتر روزمره.",
+    "bEn": "Tanzanite is the blue to violet variety of the mineral zoisite. It was recognised in the 1960s near Mount Kilimanjaro and takes its name from Tanzania.\n\n## Three colours in one stone\nA tanzanite crystal shows three different colours from three directions. By choosing the orientation, the cutter decides whether the stone reads bluer or more violet.\n\n## Heating\nMost tanzanite is brownish when found and turns blue with heat. The treatment is stable and common, and it should be recorded.\n\n## Care\nIts hardness is 6 to 7, and knocks or sudden temperature changes can damage it. It is a safer choice for pendants and earrings than for an everyday ring.",
+    "on": true
+  }
+]

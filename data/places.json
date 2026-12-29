@@ -1,0 +1,102 @@
+[
+  {
+    "id": "zambia",
+    "role": "supply",
+    "coFa": "زامبیا",
+    "coEn": "Zambia",
+    "ciFa": "کمربند مس، کاگم",
+    "ciEn": "Kagem, Copperbelt",
+    "gem": "emerald",
+    "on": true
+  },
+  {
+    "id": "mozambique",
+    "role": "supply",
+    "coFa": "موزامبیک",
+    "coEn": "Mozambique",
+    "ciFa": "مونته‌پوئز",
+    "ciEn": "Montepuez",
+    "gem": "ruby",
+    "on": true
+  },
+  {
+    "id": "madagascar",
+    "role": "supply",
+    "coFa": "ماداگاسکار",
+    "coEn": "Madagascar",
+    "ciFa": "ایلاکاکا",
+    "ciEn": "Ilakaka",
+    "gem": "sapphire",
+    "on": true
+  },
+  {
+    "id": "tanzania",
+    "role": "supply",
+    "coFa": "تانزانیا",
+    "coEn": "Tanzania",
+    "ciFa": "مرلانی",
+    "ciEn": "Merelani",
+    "gem": "tanzanite",
+    "on": true
+  },
+  {
+    "id": "botswana",
+    "role": "supply",
+    "coFa": "بوتسوانا",
+    "coEn": "Botswana",
+    "ciFa": "جوانینگ",
+    "ciEn": "Jwaneng",
+    "gem": "diamond",
+    "on": true
+  },
+  {
+    "id": "neyshabur",
+    "role": "supply",
+    "coFa": "ایران",
+    "coEn": "Iran",
+    "ciFa": "نیشابور",
+    "ciEn": "Neyshabur",
+    "gem": "turquoise",
+    "on": true
+  },
+  {
+    "id": "hotan",
+    "role": "supply",
+    "coFa": "چین",
+    "coEn": "China",
+    "ciFa": "ختن",
+    "ciEn": "Khotan",
+    "gem": "jade",
+    "on": true
+  },
+  {
+    "id": "guangzhou",
+    "role": "market",
+    "coFa": "چین",
+    "coEn": "China",
+    "ciFa": "گوانگژو",
+    "ciEn": "Guangzhou",
+    "gem": "emerald",
+    "on": true
+  },
+  {
+    "id": "shanghai",
+    "role": "market",
+    "coFa": "چین",
+    "coEn": "China",
+    "ciFa": "شانگهای",
+    "ciEn": "Shanghai",
+    "gem": "ruby",
+    "on": true
+  },
+  {
+    "id": "beijing",
+    "role": "market",
+    "coFa": "چین",
+    "coEn": "China",
+    "ciFa": "پکن",
+    "ciEn": "Beijing",
+    "gem": "turquoise",
+    "on": true
+  }
+]
