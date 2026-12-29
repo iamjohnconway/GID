@@ -1,0 +1,12 @@
+services:
+  gid:
+    build:
+      context: .
+      target: production
+      args:
+        NEXT_PUBLIC_BASE_PATH: ""
+        NEXT_PUBLIC_DEPLOY_TARGET: ""
+    container_name: gid-production
+    ports:
+      - "8080:80"
+    restart: unless-stopped

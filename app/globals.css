@@ -2,21 +2,21 @@
   font-family: Vazirmatn;
   font-weight: 100 900;
   font-display: swap;
-  src: url(/fonts/vazirmatn.woff2) format('woff2');
+  src: url(./assets/fonts/vazirmatn.woff2) format('woff2');
 }
 
 @font-face {
   font-family: CinzelDeco;
   font-weight: 400;
   font-display: swap;
-  src: url(/fonts/cinzel-decorative.woff2) format('woff2');
+  src: url(./assets/fonts/cinzel-decorative.woff2) format('woff2');
 }
 
 @font-face {
   font-family: Cormorant;
   font-weight: 500;
   font-display: swap;
-  src: url(/fonts/cormorant-latin-500.woff2) format('woff2');
+  src: url(./assets/fonts/cormorant-latin-500.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+2000-200B,U+2012-206F;
 }
 
@@ -24,7 +24,7 @@
   font-family: Cormorant;
   font-weight: 600;
   font-display: swap;
-  src: url(/fonts/cormorant-latin-600.woff2) format('woff2');
+  src: url(./assets/fonts/cormorant-latin-600.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+2000-200B,U+2012-206F;
 }
 
@@ -32,7 +32,7 @@
   font-family: Cormorant;
   font-weight: 700;
   font-display: swap;
-  src: url(/fonts/cormorant-latin-700.woff2) format('woff2');
+  src: url(./assets/fonts/cormorant-latin-700.woff2) format('woff2');
   unicode-range: U+0000-00FF,U+2000-200B,U+2012-206F;
 }
 
@@ -227,19 +227,19 @@ html[lang=en] .g .h {
 }
 
 .fr {
-  background: #2d0309 url(/images/velvet-red.webp) center/630px;
+  background: #2d0309 url(./assets/images/velvet-red.webp) center/630px;
 }
 
 .fg {
-  background: #04251e url(/images/velvet-green.webp) center/630px;
+  background: #04251e url(./assets/images/velvet-green.webp) center/630px;
 }
 
 .vs,html[data-t=r] .g .va {
-  background: #2d0309 url(/images/velvet-red.webp) center/630px;
+  background: #2d0309 url(./assets/images/velvet-red.webp) center/630px;
 }
 
 .va,html[data-t=r] .g .vs {
-  background: #04251e url(/images/velvet-green.webp) center/630px;
+  background: #04251e url(./assets/images/velvet-green.webp) center/630px;
 }
 
 .cd {

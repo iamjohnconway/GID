@@ -1,0 +1,20 @@
+services:
+  gid:
+    build:
+      context: .
+      target: dev
+    container_name: gid-nextjs
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - gid_node_modules:/app/node_modules
+      - gid_next_cache:/app/.next
+    environment:
+      NODE_ENV: development
+      NEXT_PUBLIC_BASE_PATH: ""
+    restart: unless-stopped
+
+volumes:
+  gid_node_modules:
+  gid_next_cache:

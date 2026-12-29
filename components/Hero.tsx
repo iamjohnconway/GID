@@ -1,4 +1,5 @@
 'use client';
+import { publicPath } from '@/lib/publicPath';
 
 import Link from 'next/link';
 import { T } from '@/components/ui/T';
@@ -27,7 +28,7 @@ export function Hero() {
           <div className="arch vs" style={{ position: 'absolute', inset: '3px' }} />
           <div className="arch" style={{ position: 'absolute', inset: '20px', background: 'rgba(240,215,151,.7)' }} />
           <div className="arch vs" style={{ position: 'absolute', inset: '21px' }} />
-          <img className="fl" src="/images/emerald.webp" alt="زمرد با تراش زمردی / Emerald, emerald cut" style={{ position: 'absolute', left: '13%', top: '20%', width: '74%', filter: 'drop-shadow(0 40px 34px rgba(0,0,0,.6))' }} />
+          <img className="fl" src={publicPath('/images/emerald.webp')} alt="زمرد با تراش زمردی / Emerald, emerald cut" style={{ position: 'absolute', left: '13%', top: '20%', width: '74%', filter: 'drop-shadow(0 40px 34px rgba(0,0,0,.6))' }} />
           <svg className="gx" viewBox="0 0 24 24" width="46" height="46" aria-hidden="true" style={{ position: 'absolute', left: '62%', top: '30%' }}>
             <path d="M12 0C12.800 8 16 11.200 24 12 16 12.800 12.800 16 12 24 11.200 16 8 12.800 0 12 8 11.200 11.200 8 12 0Z" fill="#fff" />
           </svg>

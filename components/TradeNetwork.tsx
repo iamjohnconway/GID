@@ -1,4 +1,5 @@
 'use client';
+import { publicPath } from '@/lib/publicPath';
 
 import Link from 'next/link';
 import { T } from '@/components/ui/T';
@@ -34,7 +35,7 @@ export function TradeNetwork() {
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '22px', alignItems: 'stretch' }}>
         <div className="cd" dir="ltr" style={{ flex: '999 1 700px', minWidth: '0', overflowX: 'auto', background: 'var(--mb)' }}>
           <div style={{ position: 'relative', minWidth: '760px', aspectRatio: '1200 / 760' }}>
-            <img className="mp" src="/images/map.svg" alt="" style={{ position: 'absolute', inset: '0', width: '100%', height: '100%' }} />
+            <img className="mp" src={publicPath('/images/map.svg')} alt="" style={{ position: 'absolute', inset: '0', width: '100%', height: '100%' }} />
             <svg viewBox="0 0 1200 760" style={{ position: 'absolute', inset: '0', width: '100%', height: '100%' }} aria-hidden="true">
               <path d="M418,462.2L419.1,463L443.2,478.7L443.7,483.1L453.3,490.8L450.3,500.3L450.8,504.6L455,507.4L455.3,509.4L453.5,514L453.9,516.4L453.6,520.1L455.9,524.9L458.8,532.4L461.2,534.1L456.1,538.6L448.9,541.6L445,541.4L442.7,543.7L438.1,544L436.4,544.9L428.4,542.8L423.5,543.4L421.4,532.9L419,529.3L417.7,527.2L411.2,525.8L407.4,523.5L403.1,522.2L400.5,520.9L397.7,518.9L393.9,509.2L390,505L388.6,500.5L389.2,496.5L387.9,489.4L390.6,489.1L393,486.3L395.6,482.3L397.2,480.7L397.1,478.2L395.7,476.4L395.3,473.4L397.2,472.5L397.5,467.9L394.9,463.6L397.2,462.7L404.5,462.8Z" style={{ fill: 'var(--hc)', opacity: '.5' }} stroke="none" />
               <path d="M393.3,624.8L384.4,630.5L379,636.3L377.2,641.4L375.5,644.3L372,644.9L371.2,648.6L370.7,651L366.7,652.9L361.5,652.5L358.2,650.3L355.4,649.4L352.4,651.2L351.2,654.9L348.3,657.2L345.4,660.6L340.9,661.4L339.2,658.7L339.4,654L334.9,646.7L333.1,645.5L331.3,623L337.7,622.7L336,595.2L340.9,595L350.8,592.3L353.4,595.4L357.4,592.4L359.4,592.4L363,590.7L364.2,591.2L367.1,597.4L368.5,598.8L370.8,603.2L378.6,611.7L381.5,612.5L381.6,615.3L383.8,620.2L388.9,621.3Z" style={{ fill: 'var(--hc)', opacity: '.5' }} stroke="none" />

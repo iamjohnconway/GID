@@ -1,4 +1,5 @@
 'use client';
+import { publicPath } from '@/lib/publicPath';
 
 import Link from 'next/link';
 import { T } from '@/components/ui/T';
@@ -277,7 +278,7 @@ export function PassportPage({ initialCode }: { initialCode: string }) {
                 <span style={{ fontSize: '13px', color: '#6b5a3a', maxWidth: '20em' }}>
                   <T fa="با اسکن این کد، صفحهٔ آنلاین همین سنگ باز می‌شود. (کد نمونه)" en="Scanning opens this stone’s page online. (Sample code)" />
                 </span>
-                <img src="/images/qr-passport.svg" width={96} height={96} alt="کد QR نمونه / Sample QR code" style={{ display: 'block' }} />
+                <img src={publicPath('/images/qr-passport.svg')} width={96} height={96} alt="کد QR نمونه / Sample QR code" style={{ display: 'block' }} />
               </div>
             </div>
           </div>

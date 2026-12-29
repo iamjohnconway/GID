@@ -1,4 +1,5 @@
 'use client';
+import { publicPath } from '@/lib/publicPath';
 
 import { T } from '@/components/ui/T';
 import { useSite } from '@/components/SiteProvider';
@@ -79,7 +80,7 @@ export function RapaportTable() {
               <T fa="کد را اسکن کنید تا گفت‌وگو با GID باز شود. پس از تأیید پرداخت، فایل همین هفته برایتان باز می‌شود." en="Scan the code to open a chat with GID. Once payment is confirmed, this week’s file unlocks." />
             </p>
             <div style={{ alignSelf: 'center', padding: '10px', background: '#fffaf0', borderRadius: '20px' }}>
-              <img src="/images/qr-whatsapp.svg" width={180} height={180} alt="کد QR نمونه / Sample QR code" style={{ display: 'block' }} />
+              <img src={publicPath('/images/qr-whatsapp.svg')} width={180} height={180} alt="کد QR نمونه / Sample QR code" style={{ display: 'block' }} />
             </div>
             <p style={{ margin: '0', fontSize: '15px', textAlign: 'center' }}>
               <span dir="ltr">{wa}</span>
