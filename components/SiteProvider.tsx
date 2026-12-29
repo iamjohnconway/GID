@@ -1,7 +1,7 @@
 'use client';
 
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import { defaultData } from '@/lib/data';
+import { defaultData, normalizeSiteData } from '@/lib/data';
 import { recall, remember } from '@/lib/storage';
 import type { Gem, Quote, SiteData } from '@/lib/types';
 
@@ -62,7 +62,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Lang>('fa');
   const [theme, setTheme] = useState<Accent>('g');
   const [mode, setMode] = useState<Mode>('l');
-  const [data, setData] = useState<SiteData>(defaultData);
+  const [data, setData] = useState<SiteData>(() => normalizeSiteData(defaultData));
 
   // The server renders the defaults; the visitor's own choices load after that.
   useEffect(() => {
@@ -70,7 +70,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
     if (recall('gid-theme') === 'r') setTheme('r');
     if (recall('gid-mode') === 'd') setMode('d');
     const saved = readSaved();
-    setData({ ...defaultData, ...saved, settings: { ...defaultData.settings, ...saved.settings } });
+    setData(normalizeSiteData({ ...defaultData, ...saved, settings: { ...defaultData.settings, ...saved.settings } }));
   }, []);
 
   const site = useMemo<Site>(() => {
@@ -78,7 +78,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
     const L: Site['L'] = (row, field) => (row as Record<string, string>)[field + (en ? 'En' : 'Fa')] ?? '';
     const root = () => document.documentElement;
     const save: Site['save'] = (key, value) => {
-      setData((d) => ({ ...d, [key]: value }));
+      setData((d) => normalizeSiteData({ ...d, [key]: value }));
       return remember(DATA_KEY, JSON.stringify({ ...readSaved(), [key]: value }));
     };
     return {
